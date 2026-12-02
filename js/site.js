@@ -159,7 +159,7 @@
       })
       .then(function () {
         btn.disabled = false;
-        btn.textContent = "Send message";
+        btn.textContent = "Book a consultation";
       });
   });
 
